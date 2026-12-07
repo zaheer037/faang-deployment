@@ -1,0 +1,27 @@
+# FAANG Tech Lab
+
+> FAANG Tech Lab is a software training institute in Guntur, Andhra Pradesh, India. It offers job-focused, classroom-based courses in Java, Spring Boot, Python, Data Structures & Algorithms, MERN Stack, Artificial Intelligence, Cybersecurity and Git & GitHub, taught by industry mentors with real projects and placement support.
+
+- Website: https://faangtechlab.com/
+- Address: 1st Floor, Lakshmipuram Main Road, opposite Sri Patibandla Sitaramaiah High School, Guntur, Andhra Pradesh 522001, India
+- Phone: +91 8179423238
+- Email: learn@faangtechlab.com
+- Founder & Technical Director: Venkat Jillellamudi
+- Managing Directors: Sivaram Yarlagadda, Sekhar Bollina
+- Free demo class: https://faangtechlab.com/#contact
+
+## Courses
+
+- [Java Course in Guntur](https://faangtechlab.com/best-java-training-course-institute-in-guntur/): Core and advanced Java with projects and placement support
+- [Spring Boot Course in Guntur](https://faangtechlab.com/best-Spring-Boot-training-course-in-guntur/): Spring Framework, REST APIs and microservices
+- [Python Programming Course in Guntur](https://faangtechlab.com/best-python-programming-training-course-institute-course-in-guntur/): Python for web development, automation and data
+- [DSA Course in Guntur](https://faangtechlab.com/best-dsa-course-training-institute-in-guntur/): Data structures and algorithms for coding interviews
+- [MERN Stack Course in Guntur](https://faangtechlab.com/best-MERN-Stack_Development-course-in-guntur/): MongoDB, Express, React and Node.js full-stack development
+- [Artificial Intelligence Course in Guntur](https://faangtechlab.com/best-artificial-intelligence-training-course-in-guntur/): AI, machine learning and deep learning
+- [Cybersecurity Course in Guntur](https://faangtechlab.com/best-cyber-security-training-institute-course-in-guntur/): Ethical hacking and penetration testing
+- [Git & GitHub Mastery Course in Guntur](https://faangtechlab.com/best-Git-and-GitHub-Mastery-training-course-in-guntur/): Version control and collaboration workflows
+
+## Optional
+
+- [About, team and office tour](https://faangtechlab.com/#about)
+- [Contact and enquiries](https://faangtechlab.com/#contact)
