@@ -487,3 +487,28 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 });
+
+// Placements "view all" and Google review "read more"
+document.addEventListener('DOMContentLoaded', () => {
+    const grid = document.getElementById('placementGrid');
+    const moreBtn = document.getElementById('placementMoreBtn');
+    if (grid && moreBtn) {
+        const label = moreBtn.textContent;
+        moreBtn.addEventListener('click', () => {
+            const open = grid.classList.toggle('is-expanded');
+            moreBtn.setAttribute('aria-expanded', String(open));
+            moreBtn.textContent = open ? 'Show fewer' : label;
+        });
+    }
+    document.querySelectorAll('.greview').forEach((card) => {
+        const text = card.querySelector('.greview-text');
+        const btn = card.querySelector('.greview-toggle');
+        if (!text || !btn) return;
+        if (text.scrollHeight <= text.clientHeight + 2) { btn.hidden = true; return; }
+        btn.addEventListener('click', () => {
+            const open = card.classList.toggle('is-open');
+            btn.setAttribute('aria-expanded', String(open));
+            btn.textContent = open ? 'Show less' : 'Read more';
+        });
+    });
+});
