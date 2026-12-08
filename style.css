@@ -2387,12 +2387,13 @@ html[data-theme='dark'] .popup-close:hover {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 300px));
     justify-content: center;
-    align-items: end;
+    align-items: stretch;
     gap: var(--spacing-lg);
 }
 
 .leader-card {
     background: var(--bg-card);
+    border-top: 4px solid transparent;
     border-radius: 16px;
     overflow: hidden;
     box-shadow: var(--shadow-light);
@@ -2461,15 +2462,6 @@ html[data-theme='dark'] .popup-close:hover {
     color: #fff;
     background: var(--primary-color);
     border-color: var(--primary-color);
-}
-
-@media (min-width: 900px) {
-    .leader-card--featured {
-        transform: translateY(-24px);
-    }
-    .leader-card--featured:hover {
-        transform: translateY(-30px);
-    }
 }
 
 @media (max-width: 899px) {
